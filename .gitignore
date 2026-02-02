@@ -1,0 +1,24 @@
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.log
+server.err.log
+server.out.log
+.env
+.env.*
+*.env
+*.env.*
+settings_payload.json
+
+# Frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+frontend/.env
+frontend/.env.*
+
+# OS
+.DS_Store
+Thumbs.db

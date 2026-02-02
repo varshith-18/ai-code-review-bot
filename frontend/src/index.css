@@ -1,0 +1,47 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 20% 98%;
+  --foreground: 215 25% 15%;
+  --card: 0 0% 100%;
+  --card-foreground: 215 25% 15%;
+  --popover: 0 0% 100%;
+  --popover-foreground: 215 25% 15%;
+  --primary: 213 94% 45%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 210 14% 93%;
+  --secondary-foreground: 215 25% 20%;
+  --muted: 210 14% 93%;
+  --muted-foreground: 215 15% 50%;
+  --accent: 188 94% 42%;
+  --accent-foreground: 0 0% 100%;
+  --destructive: 0 84% 60%;
+  --destructive-foreground: 0 0% 100%;
+  --border: 214 20% 88%;
+  --input: 214 20% 88%;
+  --ring: 213 94% 45%;
+}
+
+body { background-color: hsl(var(--background)); color: hsl(var(--foreground)); }
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: 210 20% 98%;
+  --foreground: 215 25% 15%;
+  --card: 0 0% 100%;
+  --card-foreground: 215 25% 15%;
+  --muted: 210 14% 93%;
+  --muted-foreground: 215 15% 50%;
+  --primary: 213 94% 45%;
+  --primary-foreground: 0 0% 100%;
+  --secondary: 210 14% 93%;
+  --secondary-foreground: 215 25% 20%;
+  --accent: 188 94% 42%;
+  --accent-foreground: 0 0% 100%;
+}
+
+body { @apply bg-[hsl(var(--background))] text-[hsl(var(--foreground))]; }
